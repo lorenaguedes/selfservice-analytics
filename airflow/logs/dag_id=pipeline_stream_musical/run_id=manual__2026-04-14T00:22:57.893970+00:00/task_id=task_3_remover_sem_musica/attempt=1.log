@@ -1,0 +1,15 @@
+{"timestamp":"2026-04-14T00:23:09.942240Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 385. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-04-14T00:23:12.803622Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-14T00:23:12.808398Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/tarefa_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-14T00:23:12.983628Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/tarefa_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T00:23:12.983823Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/tarefa_dag.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T00:23:12.983931Z","level":"warning","event":"The `airflow.operators.empty.EmptyOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.empty.EmptyOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/tarefa_dag.py","lineno":4,"logger":"py.warnings"}
+{"timestamp":"2026-04-14T00:23:13.220487Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.222936Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.223058Z","level":"info","event":"Current task name:task_3_remover_sem_musica","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.223250Z","level":"info","event":"Dag name:pipeline_stream_musical","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.507179Z","level":"info","event":"TASK-3: 3 registros descartados → task3.csv gerado","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.504598Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-14T00:23:13.734253Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.739494Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-14T00:23:13.751456Z","level":"info","event":"Task operator:<Task(PythonOperator): task_3_remover_sem_musica>","logger":"task.stdout"}
